@@ -1,17 +1,27 @@
-# coffeeshop
+# ☕ Coffee Shop Flutter App
 
-A new Flutter project.
+A Coffee Shop mobile application built with **Flutter and Dart**.
 
-## Getting Started
+## ✨ Features
 
-This project is a starting point for a Flutter application.
+- 🏠 Home Screen
+- ☕ Coffee Details
+- 🛒 Shopping Cart
+- ➕ Increase/Decrease Quantity
+- 💰 Price Calculation
+- 💳 Payment Screen
+- 🧩 Reusable Widgets
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Technologies
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
+- Material Design
+- Git & GitHub
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🚧 Status
+
+**Currently under development.**
+
+More features and improvements will be added.
+
