@@ -1,4 +1,4 @@
-// ignore_for_file: unused_import, non_constant_identifier_names,
+// ignore_for_file: unused_import, non_constant_identifier_names
 
 import 'package:coffeeshop/Tile.dart';
 import 'package:coffeeshop/Tile2.dart';
@@ -6,6 +6,7 @@ import 'package:coffeeshop/widgets.dart/BoldText.dart';
 import 'package:coffeeshop/widgets.dart/LightText.dart';
 import 'package:flutter/material.dart';
 import 'package:coffeeshop/DetailPage.dart';
+import 'package:coffeeshop/HomePage.dart';
 import 'package:coffeeshop/CartPage.dart';
 import 'package:coffeeshop/PaymentPage.dart';
 
@@ -27,6 +28,7 @@ class _CartPageState extends State<CartPage> {
 
   int secondQuantity = 1;
   int robustaQuantity = 1;
+
   double getTotalPrice() {
     double total = 0;
 
@@ -234,14 +236,47 @@ class _CartPageState extends State<CartPage> {
               child: Row(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
 
-                children: const [
-                  Icon(Icons.home, color: Colors.white30, size: 26),
+                children: [
+                  // ==================================================
+                  // HOME BUTTON
+                  // ==================================================
+                  GestureDetector(
+                    onTap: () {
+                      Navigator.pushReplacement(
+                        context,
+                        MaterialPageRoute(builder: (context) => HomePage()),
+                      );
+                    },
 
-                  Icon(Icons.shopping_bag, color: Color(0xffE57E3F), size: 26),
+                    child: const Icon(
+                      Icons.home,
+                      color: Colors.white30,
+                      size: 26,
+                    ),
+                  ),
 
-                  Icon(Icons.favorite, color: Colors.white30, size: 26),
+                  // ==================================================
+                  // CART BUTTON
+                  // ==================================================
+                  const Icon(
+                    Icons.shopping_bag,
+                    color: Color(0xffE57E3F),
+                    size: 26,
+                  ),
 
-                  Icon(Icons.notifications, color: Colors.white30, size: 26),
+                  // ==================================================
+                  // FAVORITE BUTTON
+                  // ==================================================
+                  const Icon(Icons.favorite, color: Colors.white30, size: 26),
+
+                  // ==================================================
+                  // NOTIFICATION BUTTON
+                  // ==================================================
+                  const Icon(
+                    Icons.notifications,
+                    color: Colors.white30,
+                    size: 26,
+                  ),
                 ],
               ),
             ),
@@ -340,6 +375,7 @@ class _CartPageState extends State<CartPage> {
             size: "S",
             price: "4.20",
             quantity: smallQuantity,
+
             onMinus: () {
               if (smallQuantity > 1) {
                 setState(() {
@@ -347,6 +383,7 @@ class _CartPageState extends State<CartPage> {
                 });
               }
             },
+
             onPlus: () {
               setState(() {
                 smallQuantity++;
@@ -361,6 +398,7 @@ class _CartPageState extends State<CartPage> {
             size: "M",
             price: "4.20",
             quantity: mediumQuantity,
+
             onMinus: () {
               if (mediumQuantity > 1) {
                 setState(() {
@@ -368,6 +406,7 @@ class _CartPageState extends State<CartPage> {
                 });
               }
             },
+
             onPlus: () {
               setState(() {
                 mediumQuantity++;
@@ -382,6 +421,7 @@ class _CartPageState extends State<CartPage> {
             size: "L",
             price: "4.20",
             quantity: largeQuantity,
+
             onMinus: () {
               if (largeQuantity > 1) {
                 setState(() {
@@ -389,6 +429,7 @@ class _CartPageState extends State<CartPage> {
                 });
               }
             },
+
             onPlus: () {
               setState(() {
                 largeQuantity++;
@@ -491,6 +532,7 @@ class _CartPageState extends State<CartPage> {
 
                 _smallQuantityRow(
                   quantity: secondQuantity,
+
                   onMinus: () {
                     if (secondQuantity > 1) {
                       setState(() {
@@ -498,6 +540,7 @@ class _CartPageState extends State<CartPage> {
                       });
                     }
                   },
+
                   onPlus: () {
                     setState(() {
                       secondQuantity++;
@@ -598,6 +641,7 @@ class _CartPageState extends State<CartPage> {
 
                 _smallQuantityRow(
                   quantity: robustaQuantity,
+
                   onMinus: () {
                     if (robustaQuantity > 1) {
                       setState(() {
@@ -605,6 +649,7 @@ class _CartPageState extends State<CartPage> {
                       });
                     }
                   },
+
                   onPlus: () {
                     setState(() {
                       robustaQuantity++;
@@ -645,6 +690,7 @@ class _CartPageState extends State<CartPage> {
           child: Center(
             child: Text(
               size,
+
               style: const TextStyle(
                 color: Colors.white,
                 fontSize: 15,
@@ -662,6 +708,7 @@ class _CartPageState extends State<CartPage> {
             children: [
               const Text(
                 "\$",
+
                 style: TextStyle(
                   color: Color(0xffE58A45),
                   fontSize: 19,
@@ -673,6 +720,7 @@ class _CartPageState extends State<CartPage> {
 
               Text(
                 price,
+
                 style: const TextStyle(
                   color: Colors.white,
                   fontSize: 19,
@@ -696,13 +744,13 @@ class _CartPageState extends State<CartPage> {
           decoration: BoxDecoration(
             color: const Color(0xff0D1117),
             borderRadius: BorderRadius.circular(10),
-
             border: Border.all(color: const Color(0xffE58A45), width: 1.3),
           ),
 
           child: Center(
             child: Text(
               quantity.toString(),
+
               style: const TextStyle(
                 color: Colors.white,
                 fontSize: 16,
@@ -749,6 +797,7 @@ class _CartPageState extends State<CartPage> {
           child: Center(
             child: Text(
               quantity.toString(),
+
               style: const TextStyle(
                 color: Colors.white,
                 fontSize: 16,

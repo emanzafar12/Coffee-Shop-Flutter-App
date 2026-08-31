@@ -49,9 +49,7 @@ class _DetailPageState extends State<DetailPage> {
 
               child: Stack(
                 children: [
-                  // ==================================================
                   // COFFEE BEANS IMAGE
-                  // ==================================================
                   Positioned.fill(
                     child: Image.asset(
                       "assets/coffeeBeans.png",
@@ -59,9 +57,7 @@ class _DetailPageState extends State<DetailPage> {
                     ),
                   ),
 
-                  // ==================================================
                   // DARK GRADIENT
-                  // ==================================================
                   Positioned.fill(
                     child: Container(
                       decoration: BoxDecoration(

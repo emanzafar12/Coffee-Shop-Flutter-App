@@ -20,6 +20,13 @@ class HomePage extends StatelessWidget {
       child: Scaffold(
         bottomNavigationBar: BottomNavigationBar(
           onTap: (index) {
+            if (index == 0) {
+              Navigator.pushReplacement(
+                context,
+                MaterialPageRoute(builder: (context) => HomePage()),
+              );
+            }
+
             if (index == 1) {
               Navigator.push(
                 context,
